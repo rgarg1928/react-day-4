@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-day-4/static/css/main.c3819ba6.css",
+    "main.js": "/react-day-4/static/js/main.6447503f.js",
+    "index.html": "/react-day-4/index.html",
+    "main.c3819ba6.css.map": "/react-day-4/static/css/main.c3819ba6.css.map",
+    "main.6447503f.js.map": "/react-day-4/static/js/main.6447503f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c3819ba6.css",
+    "static/js/main.6447503f.js"
+  ]
+}
